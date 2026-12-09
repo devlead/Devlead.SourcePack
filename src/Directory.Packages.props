@@ -9,7 +9,7 @@
     <PackageVersion Include="Microsoft.Build.Utilities.Core" Version="18.12.2" />
     <PackageVersion Include="System.Text.Json" Version="10.0.16" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
-    <PackageVersion Include="Devlead.Console" Version="2026.11.12.1057" />
+    <PackageVersion Include="Devlead.Console" Version="2026.12.9.1106" />
     <PackageVersion Include="xunit.v3.mtp-v2" Version="4.0.4" />
   </ItemGroup>
 </Project>
